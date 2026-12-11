@@ -139,7 +139,7 @@ function App() {
               <span>GitHub</span>
             </a>
             <a
-              href="https://www.linkedin.com/in/AyanKhan"
+              href="https://www.linkedin.com/in/ayan-khan-58158730a"
               target="_blank"
               rel="noreferrer"
               className="inline-flex items-center gap-1.5 hover:text-cyan-electric transition-colors"
