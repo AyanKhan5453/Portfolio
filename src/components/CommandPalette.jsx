@@ -92,7 +92,7 @@ export default function CommandPalette({ isOpen, onClose, onOpenResume }) {
       tag: 'External',
       icon: Globe,
       onSelect: () => {
-        window.open('https://www.linkedin.com/in/AyanKhan', '_blank');
+        window.open('https://www.linkedin.com/in/ayan-khan-58158730a', '_blank');
         onClose();
       },
     },

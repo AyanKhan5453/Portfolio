@@ -131,7 +131,7 @@ export default function HeroBento({ onOpenResume }) {
               GitHub
             </a>
             <a
-              href="https://www.linkedin.com/in/AyanKhan"
+              href="https://www.linkedin.com/in/ayan-khan-58158730a"
               target="_blank"
               rel="noreferrer"
               className="inline-flex items-center gap-2 bg-obsidian border border-slate-border text-alabaster font-mono text-sm px-4 py-2.5 rounded-lg hover:border-cyan-electric hover:text-cyan-electric hover:-translate-y-0.5 transition-all"
